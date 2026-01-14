@@ -1,0 +1,11 @@
+[
+  {
+    "request_id": "req_001",
+    "match_id": "match_001",
+    "sender_id": "u_alice",
+    "receiver_id": "u_bob",
+    "message": "カードAとカードBを交換できますか？",
+    "status": "pending",
+    "created_at": "2026-01-13T10:07:00Z"
+  }
+]

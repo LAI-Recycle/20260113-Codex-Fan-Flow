@@ -1,0 +1,38 @@
+[
+  {
+    "item_id": "item_card_001",
+    "idol_id": "idol_1",
+    "series_id": "シリーズ1",
+    "name": "シリーズ1 カードA",
+    "type": "card",
+    "rarity": "common",
+    "image_url": "https://example.com/items/item_card_001.png"
+  },
+  {
+    "item_id": "item_card_002",
+    "idol_id": "idol_1",
+    "series_id": "シリーズ1",
+    "name": "シリーズ1 カードB",
+    "type": "card",
+    "rarity": "common",
+    "image_url": "https://example.com/items/item_card_002.png"
+  },
+  {
+    "item_id": "item_standee_001",
+    "idol_id": "idol_1",
+    "series_id": "シリーズ1",
+    "name": "シリーズ1 アクリルスタンドA",
+    "type": "standee",
+    "rarity": "rare",
+    "image_url": "https://example.com/items/item_standee_001.png"
+  },
+  {
+    "item_id": "item_card_003",
+    "idol_id": "idol_1",
+    "series_id": "シリーズ2",
+    "name": "シリーズ2 カードA",
+    "type": "card",
+    "rarity": "ultra",
+    "image_url": "https://example.com/items/item_card_003.png"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "user_id": "u_alice",
+    "display_name": "佐藤美咲",
+    "city": "東京",
+    "location_consent": true,
+    "followed_idols": [
+      "idol_1"
+    ],
+    "badges": [
+      "シリーズ1コンプリート"
+    ],
+    "created_at": "2026-01-13T09:00:00Z"
+  },
+  {
+    "user_id": "u_bob",
+    "display_name": "高橋蓮",
+    "city": "東京",
+    "location_consent": true,
+    "followed_idols": [
+      "idol_1"
+    ],
+    "badges": [],
+    "created_at": "2026-01-13T09:10:00Z"
+  },
+  {
+    "user_id": "u_chris",
+    "display_name": "小林隼人",
+    "city": "大阪",
+    "location_consent": false,
+    "followed_idols": [
+      "idol_1"
+    ],
+    "badges": [],
+    "created_at": "2026-01-13T09:20:00Z"
+  }
+]

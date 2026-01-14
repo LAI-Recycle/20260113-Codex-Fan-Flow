@@ -1,0 +1,153 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fan-Flow MVP 介面</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient"></div>
+
+    <header class="topbar">
+      <div class="logo">
+        <span class="logo-mark"></span>
+        <div>
+          <div class="logo-title">Fan-Flow</div>
+          <div class="logo-sub">數位祭壇 + 智能媒合</div>
+        </div>
+      </div>
+
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="搜尋周邊、偶像、收藏家" />
+        <button class="ghost-btn" type="button">篩選</button>
+      </div>
+
+      <div class="user-chip" id="userChip">
+        <div class="avatar">U</div>
+        <div>
+          <div class="user-name">使用者</div>
+          <div class="user-city">城市</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="shell">
+      <aside class="sidebar">
+        <section class="panel">
+          <h3>偶像</h3>
+          <div class="idol-list" id="idolList"></div>
+        </section>
+
+        <section class="panel">
+          <h3>祭壇篩選</h3>
+          <div class="chip-group" id="filterChips"></div>
+        </section>
+
+        <section class="panel stats">
+          <h3>收藏統計</h3>
+          <div class="stat-grid" id="statGrid"></div>
+        </section>
+
+        <section class="panel">
+          <h3>快速操作</h3>
+          <button class="action-btn" type="button">新增收藏</button>
+          <button class="action-btn ghost" type="button">從圖鑑匯入</button>
+          <button class="action-btn ghost" type="button">分享祭壇</button>
+        </section>
+      </aside>
+
+      <main class="content">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">你的收藏，化為有呼吸的祭壇。</p>
+            <h1 id="heroTitle">為每個應援打造儀式牆</h1>
+            <p class="hero-sub" id="heroSubtitle">
+              追蹤重複、標註稀有，讓智能媒合把對的人帶到你面前。
+            </p>
+            <div class="hero-actions">
+              <button class="action-btn" type="button">佈置祭壇</button>
+              <button class="action-btn ghost" type="button">查看媒合信箱</button>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-inner">
+              <div class="hero-highlight">主題色</div>
+              <div class="hero-title">主推偶像</div>
+              <p class="hero-note">自動載入官方圖鑑，讓交換流程更清楚。</p>
+              <div class="hero-tags">
+                <span class="badge badge-theme">主題</span>
+                <span class="badge">圖鑑同步</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="altar">
+          <div class="section-header">
+            <div>
+              <h2>虛擬祭壇</h2>
+              <p class="section-sub">拖拉重新排列，點選卡片查看詳情。</p>
+            </div>
+            <div class="section-actions">
+              <button class="ghost-btn" type="button">網格視圖</button>
+              <button class="ghost-btn" type="button">櫃體視圖</button>
+            </div>
+          </div>
+          <div class="altar-grid" id="altarGrid"></div>
+        </section>
+
+        <section class="community">
+          <div class="section-header">
+            <div>
+              <h2>社群河道</h2>
+              <p class="section-sub">來自粉絲社群的最新動態。</p>
+            </div>
+            <div class="section-actions">
+              <button class="ghost-btn" type="button">只看稀有上傳</button>
+              <button class="ghost-btn" type="button">追蹤偶像</button>
+            </div>
+          </div>
+          <div class="feed" id="activityFeed"></div>
+        </section>
+      </main>
+
+      <aside class="rightbar">
+        <section class="panel">
+          <div class="panel-head">
+            <h3>完美媒合</h3>
+            <button class="ghost-btn" type="button">全部通知</button>
+          </div>
+          <div class="match-list" id="matchList"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h3>願望清單</h3>
+            <button class="ghost-btn" type="button">新增</button>
+          </div>
+          <div class="wishlist" id="wishlist"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h3>熱門周邊</h3>
+            <button class="ghost-btn" type="button">檢視圖鑑</button>
+          </div>
+          <div class="catalog" id="catalogHighlights"></div>
+        </section>
+      </aside>
+    </div>
+
+    <div class="modal" id="itemModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close="true"></div>
+      <div class="modal-panel">
+        <button class="modal-close" type="button" data-close="true">關閉</button>
+        <div class="modal-content" id="modalContent"></div>
+      </div>
+    </div>
+
+    <noscript class="noscript">需要啟用 JavaScript 才能載入資料。</noscript>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "collection_id": "c_alice_001",
+    "user_id": "u_alice",
+    "item_id": "item_card_001",
+    "tag": "open_to_trade",
+    "quantity": 2,
+    "note": "ダブり",
+    "updated_at": "2026-01-13T10:00:00Z"
+  },
+  {
+    "collection_id": "c_alice_002",
+    "user_id": "u_alice",
+    "item_id": "item_standee_001",
+    "tag": "display_only",
+    "quantity": 1,
+    "note": "",
+    "updated_at": "2026-01-13T10:00:00Z"
+  },
+  {
+    "collection_id": "c_bob_001",
+    "user_id": "u_bob",
+    "item_id": "item_card_002",
+    "tag": "open_to_trade",
+    "quantity": 1,
+    "note": "",
+    "updated_at": "2026-01-13T10:05:00Z"
+  },
+  {
+    "collection_id": "c_chris_001",
+    "user_id": "u_chris",
+    "item_id": "item_card_003",
+    "tag": "display_only",
+    "quantity": 1,
+    "note": "",
+    "updated_at": "2026-01-13T10:10:00Z"
+  }
+]
